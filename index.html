@@ -20,9 +20,20 @@
   a { color:var(--accent); overflow-wrap:anywhere; }
   code { font-size:.9em; }
   @media (max-width:480px) { main { padding:1.25rem 1rem 3rem; } table, thead, tbody, tr, th, td { display:block; } thead { display:none; } td { border:0; padding:.2rem 0; } tr { border-bottom:1px solid var(--rule); padding:.5rem 0; } }
+  .site { background:#47505f; border-bottom:3px solid #ff0003; }
+  .site .bar { max-width:44rem; margin:0 auto; padding:1rem 1.25rem; display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+  .site img { display:block; width:200px; height:auto; }
+  @media (max-width:420px) { .site img { width:150px; } .site .game { font-size:.75rem; } }
+  .site .game { color:#ffffff; font-weight:600; letter-spacing:.12em; text-transform:uppercase; font-size:.85rem; opacity:.9; }
 </style>
 </head>
 <body>
+<header class="site">
+  <div class="bar">
+    <img src="recursiveone-logo.png" alt="Recursive One" width="200" height="97">
+    <span class="game">Platform No 9</span>
+  </div>
+</header>
 <main>
 <h1>Privacy Policy &mdash; Platform No 9</h1>
 <p class="meta">Effective date: 5 December 2026<br>
