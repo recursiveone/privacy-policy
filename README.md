@@ -2,6 +2,6 @@
 
 Privacy policy of the Android game **Platform No 9** by Recursive One.
 
-Read it here: https://recursiveone.github.io/platformno9-privacy-policy/
+Read it here: https://recursiveone.github.io/privacy-policy/
 
 Contact: recursiveone.official@gmail.com
